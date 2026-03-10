@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Aluno\\Desktop\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj": {}
+    "C:\\Users\\Aluno\\Desktop\\ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Aluno\\Desktop\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj": {
+    "C:\\Users\\Aluno\\Desktop\\ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Aluno\\Desktop\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj",
+        "projectUniqueName": "C:\\Users\\Aluno\\Desktop\\ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj",
         "projectName": "AulaApiDevOpsManhaPiaget",
-        "projectPath": "C:\\Users\\Aluno\\Desktop\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj",
+        "projectPath": "C:\\Users\\Aluno\\Desktop\\ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj",
         "packagesPath": "C:\\Users\\Aluno\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Aluno\\Desktop\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget\\obj\\",
+        "outputPath": "C:\\Users\\Aluno\\Desktop\\ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
